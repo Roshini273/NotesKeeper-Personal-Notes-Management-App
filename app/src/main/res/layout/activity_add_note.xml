@@ -1,19 +1,27 @@
+
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:padding="16dp"
     android:orientation="vertical"
     android:layout_height="match_parent"
-    android:layout_width="match_parent">
+    android:layout_width="match_parent"
+    android:background="#121225">
 
     <EditText
         android:id="@+id/editNote"
         android:hint="Enter your note"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content" />
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#A9A5C2"
+        android:backgroundTint="#9575CD" />
 
     <Button
         android:id="@+id/saveNoteButton"
         android:text="Save"
         android:layout_marginTop="20dp"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content" />
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#7952B3" />
+
 </LinearLayout>

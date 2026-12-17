@@ -1,17 +1,33 @@
+
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:orientation="vertical"
     android:layout_height="match_parent"
-    android:layout_width="match_parent">
+    android:layout_width="match_parent"
+    android:background="#F8F4FF"
+    android:padding="16dp">
 
     <ListView
         android:id="@+id/listView"
         android:layout_weight="1"
         android:layout_width="match_parent"
-        android:layout_height="0dp"/>
+        android:layout_height="0dp"
+        android:background="#FFFFFF"
+        android:divider="#E8DDF7"
+        android:dividerHeight="1dp"
+        android:padding="12dp"
+        android:cacheColorHint="#FFFFFF"
+        android:listSelector="#F1E9FF"/>
 
     <Button
         android:id="@+id/addButton"
-        android:text="+"
+        android:text="+ Add Note"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#8E63CE"
+        android:elevation="8dp"
+        android:layout_marginTop="16dp"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"/>
+        android:layout_height="58dp"/>
+
 </LinearLayout>
